@@ -87,8 +87,8 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 ### CLN (Core Lightning)
 
 - [Video Tutorial: Step-by-Step CLN Installation](https://www.youtube.com/watch?v=_Hrnls92TxQ)
-- [RaspiBolt CLN Installation and Configuration](https://raspibolt.org/guide/bonus/lightning/cln.html)
 - [Core Lightning Plugins Repository](https://github.com/lightningd/plugins)
+- [RaspiBolt CLN Installation and Configuration](https://raspibolt.org/docs/bonus/lightning/cln)
 
 ## Backups and Recovery
 
@@ -136,7 +136,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Validated Lightning Signer: Enhanced Security for Lightning Nodes](https://vls.tech/)
 - [Sphinx Key: Hardware Security Module for Lightning](https://github.com/stakwork/sphinx-key)
 - [Lightning Vault: Secure Key Management Solution](https://github.com/bolt-observer/lightning-vault/)
-- [Validating Lightning Signer (VLS): Library for Securing Lightning Nodes](https://github.com/lightning-signer/validating-lightning-signer)
+- [Validating Lightning Signer (VLS): Library for Securing Lightning Nodes](https://gitlab.com/lightning-signer/validating-lightning-signer)
 - [ngx_l402: Nginx Module for L402 Lightning Network Authentication](https://github.com/DhananjayPurohit/ngx_l402)
 
 ## Node Management Tools
@@ -181,7 +181,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [LndHub.go: Accounting Wrapper for Lightning Network (LndHub Compatible)](https://github.com/getAlby/lndhub.go)
 - [NodeGuard: Self-Hosted Treasury and Channel Management for LND](https://github.com/Elenpay/NodeGuard)
 - [Regolancer: Flexible CLI Rebalancer for LND](https://github.com/rkfg/regolancer)
-- [Liquidator: LND Channel Liquidity Daemon](https://github.com/Elenpay/liquidator)
+- [Liquidator: LND Channel Liquidity Daemon](https://github.com/Lunar-Rails/ep-liquidator)
 - [RaspiBolt Helper: Status banner and updater for a hand-installed RaspiBolt LND node](https://github.com/satcat21/raspibolt-helper)
 
 
