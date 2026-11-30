@@ -1,6 +1,7 @@
 ---
 title: "Lightning Network Node Hosting: How to Run One"
 description: "How to run a Lightning Network node: self-host or use Lightning Network node hosting. Setup, channels, backups, and tools for node operators."
+permalink: /
 ---
 
 # Lightning Network Node Hosting: How to Run One
