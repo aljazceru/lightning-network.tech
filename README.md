@@ -131,6 +131,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Torq: Advanced Lightning Network Management Platform](https://github.com/lncapital/torq)
 - [Core Lightning Application: Official Desktop App for Core Lightning](https://github.com/ElementsProject/cln-application)
 - [Bitcoin Connect: Enable WebLN in All Browsers with a Single Button](https://github.com/getAlby/bitcoin-connect)
+- [Lightning Driver UI: Node Manager for CLN and LND](https://github.com/jfrader/lightning-driver-ui)
 
 ## Security Tools
 
@@ -193,6 +194,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Lightning Watch: Real-Time Lightning Network Monitoring](https://lightning.watch/)
 - [Alby Hub: Your Own Bitcoin Lightning Node](https://github.com/getAlby/hub)
 - [Lightning.Pub: Nostr Native Lightning Node](https://github.com/shocknet/Lightning.Pub)
+- [unbeholden-lnurl: Lightning Address Server for Your Own Node](https://github.com/unbeholdendev/unbeholden-lnurl)
 
 ## Channel Management
 
