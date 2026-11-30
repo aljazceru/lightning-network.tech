@@ -1,4 +1,26 @@
-# Comprehensive Lightning Network Node Operator Resources
+---
+title: "Lightning Network Node Hosting: How to Run One"
+description: "How to run a Lightning Network node: self-host or use Lightning Network node hosting. Setup, channels, backups, and tools for node operators."
+---
+
+# Lightning Network Node Hosting: How to Run One
+
+## Lightning Network Node
+
+A Lightning Network node is software that opens payment channels, sends and receives Lightning payments, and can route payments between other nodes. It runs on top of Bitcoin: channel updates stay off-chain, and the channel open and the final close settle on the base chain. Operators usually run [LND](https://github.com/lightningnetwork/lnd) or [Core Lightning](https://github.com/ElementsProject/lightning).
+
+## How to Run a Lightning Node
+
+1. Install Bitcoin and a Lightning implementation on the same machine. [RaspiBlitz](https://github.com/rootzoll/raspiblitz), [Umbrel](https://getumbrel.com/), and [MyNode](https://mynodebtc.com/) ship that stack. A manual path is the [LND installation docs](https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md).
+2. Create the wallet and write the seed down before you send funds to the node.
+3. Open a channel to another node. You need balance on your side of that channel to send.
+4. Back up channel state, not only the seed. The LND seed restores on-chain funds; channel funds also need a static channel backup ([LND recovery](https://github.com/lightningnetwork/lnd/blob/master/docs/recovery.md)).
+
+More install paths are under Node Installation, Self-Hosting Solutions, and Backups and Recovery.
+
+## Lightning Network Node Hosting
+
+Hosting is who runs the machine. Self-hosted means the node runs on hardware you control: RaspiBlitz, Umbrel, MyNode, and Minibolt, listed under Self-Hosting Solutions. Managed hosting means a provider runs the server. [nodl](https://www.nodl.eu/) offers a hardware node and cloud nodes; check who holds the keys before you fund one. Voltage ended self-serve node hosting on 2026-08-31 and now sells enterprise infrastructure only ([announcement](https://voltage.cloud/blog/sunsetting-self-serve)). Other tracked hosts are under Managed Cloud Hosting.
 
 A curated collection of essential tools, guides, and communities for Bitcoin Lightning Network node operators.
 
@@ -18,26 +40,29 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 
 ## Table of Contents
 
-1. [Essential Reading](#essential-reading)
-2. [Node Installation](#node-installation)
-3. [Backups and Recovery](#backups-and-recovery)
-4. [Self-Hosting Solutions](#self-hosting-solutions)
-5. [Managed Cloud Hosting](#managed-cloud-hosting)
-6. [Lightning Network Implementations](#lightning-network-implementations)
-7. [Node Management Web Interfaces](#node-management-web-interfaces)
-8. [Security Tools](#security-tools)
-9. [Node Management Tools](#node-management-tools)
-10. [Node Services](#node-services)
-11. [Channel Management](#channel-management)
-12. [Tutorials and Guides](#tutorials-and-guides)
-13. [Liquidity Management](#liquidity-management)
-14. [Network Explorers](#network-explorers)
-15. [Communities](#communities)
-16. [Watchtowers](#watchtowers)
-17. [Mempool Resources](#mempool-resources)
-18. [Educational Resources](#educational-resources)
-19. [Network Statistics](#network-statistics)
-20. [Further Reading](#further-reading)
+1. [Lightning Network Node](#lightning-network-node)
+2. [How to Run a Lightning Node](#how-to-run-a-lightning-node)
+3. [Lightning Network Node Hosting](#lightning-network-node-hosting)
+4. [Essential Reading](#essential-reading)
+5. [Node Installation](#node-installation)
+6. [Backups and Recovery](#backups-and-recovery)
+7. [Self-Hosting Solutions](#self-hosting-solutions)
+8. [Managed Cloud Hosting](#managed-cloud-hosting)
+9. [Lightning Network Implementations](#lightning-network-implementations)
+10. [Node Management Web Interfaces](#node-management-web-interfaces)
+11. [Security Tools](#security-tools)
+12. [Node Management Tools](#node-management-tools)
+13. [Node Services](#node-services)
+14. [Channel Management](#channel-management)
+15. [Tutorials and Guides](#tutorials-and-guides)
+16. [Liquidity Management](#liquidity-management)
+17. [Network Explorers](#network-explorers)
+18. [Communities](#communities)
+19. [Watchtowers](#watchtowers)
+20. [Mempool Resources](#mempool-resources)
+21. [Educational Resources](#educational-resources)
+22. [Network Statistics](#network-statistics)
+23. [Further Reading](#further-reading)
 
 ## Essential Reading
 
