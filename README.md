@@ -162,6 +162,9 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [payany](https://github.com/daywalker90/payany) - Core Lightning plugin that pays LNURL and Lightning addresses from the CLI.
 - [vitality](https://github.com/daywalker90/vitality) - Core Lightning plugin that watches channel health, gossip, and Amboss online status.
 - [xrebalance](https://github.com/ksedgwic/xrebalance) - Core Lightning plugin that circular-rebalances channels using askrene.
+- [cln-nip47](https://github.com/daywalker90/cln-nip47) - Core Lightning plugin that accepts NIP-47 connections for a single user.
+- [CLN Plugins](https://github.com/Blockstream/cln-plugins) - Core Lightning plugins for Prometheus metrics, node events, signed balances, and RPC logs.
+- [CLN exporter](https://github.com/niftynei/exporter) - Core Lightning plugin that exposes Prometheus metrics and compact channel history.
 
 ### LND Tools
 - [Balance of Satoshis: Advanced Node Management Toolkit](https://github.com/alexbosworth/balanceofsatoshis)
