@@ -95,6 +95,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 
 - [LND Backup and Recovery Strategies](https://github.com/lightningnetwork/lnd/blob/master/docs/recovery.md)
 - [Core Lightning Backup Best Practices](https://lightning.readthedocs.io/BACKUP.html)
+- [Aezeed Mnemonic Checker](https://github.com/lightninglabs/aezeedcheck)
 
 ## Self-Hosting Solutions
 
@@ -106,6 +107,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Minibolt: Step-by-Step Guide to Building a Bitcoin & Lightning Node](https://github.com/minibolt-guide/minibolt)
 - [Awning: Portable Docker-Only Bitcoin + Lightning Node](https://github.com/giovantenne/awning)
 - [TunnelSats: Pre-Configured VPN for Lightning Nodes](https://github.com/Tunnelsats/tunnelsats)
+- [bitcoinix: NixOS Lightning Node Modules](https://github.com/bitcoinix/bitcoinix)
 
 ## Managed Cloud Hosting
 
@@ -132,6 +134,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Core Lightning Application: Official Desktop App for Core Lightning](https://github.com/ElementsProject/cln-application)
 - [Bitcoin Connect: Enable WebLN in All Browsers with a Single Button](https://github.com/getAlby/bitcoin-connect)
 - [Lightning Driver UI: Node Manager for CLN and LND](https://github.com/jfrader/lightning-driver-ui)
+- [LDK Server GUI: Web Dashboard for LDK Server](https://github.com/randomlogin/ldk-server-gui)
 
 ## Security Tools
 
@@ -165,6 +168,8 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [cln-nip47](https://github.com/daywalker90/cln-nip47) - Core Lightning plugin that accepts NIP-47 connections for a single user.
 - [CLN Plugins](https://github.com/Blockstream/cln-plugins) - Core Lightning plugins for Prometheus metrics, node events, signed balances, and RPC logs.
 - [CLN exporter](https://github.com/niftynei/exporter) - Core Lightning plugin that exposes Prometheus metrics and compact channel history.
+- [barq](https://github.com/coffee-tools/barq) - Core Lightning plugin that pays BOLT11 and BOLT12 invoices with LDK pathfinding.
+- [cln-mint](https://github.com/lnurlcash/cln-mint) - Core Lightning plugin that runs an LNURLcash mint funded by the node.
 
 ### LND Tools
 - [Balance of Satoshis: Advanced Node Management Toolkit](https://github.com/alexbosworth/balanceofsatoshis)
