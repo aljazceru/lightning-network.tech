@@ -23,6 +23,8 @@ More install paths are under Node Installation, Self-Hosting Solutions, and Back
 
 Hosting is who runs the machine. Self-hosted means the node runs on hardware you control: RaspiBlitz, Umbrel, MyNode, and Minibolt, listed under Self-Hosting Solutions. Managed hosting means a provider runs the server. [nodl](https://www.nodl.eu/) offers a hardware node and cloud nodes; check who holds the keys before you fund one. Voltage ended self-serve node hosting on 2026-08-31 and now sells enterprise infrastructure only ([announcement](https://voltage.cloud/blog/sunsetting-self-serve)). Other tracked hosts are under Managed Cloud Hosting.
 
+Two longer notes on this site: [Lightning Network Node Hosting](/lightning-network-node-hosting/) and [Lightning Network Node Hosting: Who Holds the Keys](/lightning-network-node-hosting-keys/).
+
 A curated collection of essential tools, guides, and communities for Bitcoin Lightning Network node operators.
 
 ## What is the Lightning Network?
