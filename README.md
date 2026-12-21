@@ -230,6 +230,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 ### Inbound Liquidity
 
 - [Comprehensive Inbound Liquidity Guide](https://github.com/openoms/lightning-node-management/blob/master/docs/createinboundliquidity.md)
+- [Inbound Liquidity Explained in 45 Seconds](https://pennyops.github.io/explainers/inbound-liquidity/) - Short animated explainer for beginners: why a new channel can send but not receive, and four ways to get inbound (spend, swap out, buy a channel from an LSP or marketplace, let the wallet manage it), with sources
 
 ### Swaps and Exchanges
 
