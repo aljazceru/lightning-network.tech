@@ -290,6 +290,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 
 - [Johoe's Bitcoin Mempool Statistics: Historical Mempool Data](https://jochen-hoenicke.de/queue/#BTC,24h,weight)
 - [TX Street: Visual Bitcoin and Ethereum Transaction Monitor](https://txstreet.com/v/btc)
+- [Stuck Transaction? RBF vs CPFP Explained in 46 Seconds](https://pennyops.github.io/explainers/stuck-tx/) - Short animated explainer with worked numbers: why a low-fee transaction (e.g. a channel open) waits in the mempool, and how Replace-By-Fee and Child-Pays-For-Parent bump it
 
 ## Educational Resources
 
