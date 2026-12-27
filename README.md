@@ -242,6 +242,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Boltz Client: Non-Custodial Swap Client for CLN & LND](https://github.com/BoltzExchange/boltz-client)
 - [PeerSwap: Channel-Aware Bitcoin and Liquid Swaps for Lightning Nodes](https://github.com/ElementsProject/peerswap)
 - [ZigZag: Fast Crypto Exchange with Lightning Support](https://zigzag.io/)
+- [AceChange: Crypto Swaps with Lightning Support](https://www.acechange.io/) - swaps LN BTC to and from on-chain BTC, stablecoins and other coins; no account, optional "More anonymous" mode
 
 ### Liquidity Marketplaces
 
