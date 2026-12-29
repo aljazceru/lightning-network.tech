@@ -137,6 +137,9 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Bitcoin Connect: Enable WebLN in All Browsers with a Single Button](https://github.com/getAlby/bitcoin-connect)
 - [Lightning Driver UI: Node Manager for CLN and LND](https://github.com/jfrader/lightning-driver-ui)
 - [LDK Server GUI: Web Dashboard for LDK Server](https://github.com/randomlogin/ldk-server-gui)
+- [Lightning Mate: Umbrel Autopilot for LND Fees and Rebalances](https://github.com/opensourceminers/lightningmate)
+- [Lightning Control Center: Self-Hosted Dashboard for LND](https://github.com/lioranecho-cpu/lightning-control-center)
+- [LightningOS Light: Mainnet Manager for LND](https://github.com/jvxis/brln-os-light)
 
 ## Security Tools
 
@@ -255,7 +258,6 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [LNBIG: Large-Scale Lightning Network Service Provider](https://lnbig.com/)
 - [Lightning Network Plus (LN+): Collaborative Channel Opening](https://lightningnetwork.plus/)
 
-- [LightningTo.Me: Free Inbound Liquidity Service](https://lightningto.me/)
 - [Bitrefill Thor Channels: On-Demand Lightning Channels](https://www.bitrefill.com/buy/lightning-channel/)
 - [Voltage Flow: Automated Liquidity Management](https://voltage.cloud/flow/)
 - [Blocktank: Professional Lightning Service Provider](https://blocktank.to/)
@@ -267,6 +269,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 
 - [LN Lighthouse: Visual Lightning Network Explorer](https://lnlighthouse.online/)
 - [Mempool Lightning Explorer: Bitcoin and Lightning Integration](https://mempool.space/lightning)
+- [Gossip Observer: Lightning Gossip Propagation Metrics](https://gossip-observer.jharveyb.xyz/)
 
 ## Communities
 
