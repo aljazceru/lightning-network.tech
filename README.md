@@ -12,7 +12,7 @@ A Lightning Network node is software that opens payment channels, sends and rece
 
 ## How to Run a Lightning Node
 
-1. Install Bitcoin and a Lightning implementation on the same machine. [RaspiBlitz](https://github.com/rootzoll/raspiblitz), [Umbrel](https://getumbrel.com/), and [MyNode](https://mynodebtc.com/) ship that stack. A manual path is the [LND installation docs](https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md).
+1. Install Bitcoin and a Lightning implementation on the same machine. [RaspiBlitz](https://github.com/raspiblitz/raspiblitz), [Umbrel](https://getumbrel.com/), and [MyNode](https://mynodebtc.com/) ship that stack. A manual path is the [LND installation docs](https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md).
 2. Create the wallet and write the seed down before you send funds to the node.
 3. Open a channel to another node. You need balance on your side of that channel to send.
 4. Back up channel state, not only the seed. The LND seed restores on-chain funds; channel funds also need a static channel backup ([LND recovery](https://github.com/lightningnetwork/lnd/blob/master/docs/recovery.md)).
@@ -33,7 +33,7 @@ The Lightning Network is a Layer-2 payment protocol on top of Bitcoin that enabl
 
 ## Where to start
 
-If you've never set one up: [RaspiBlitz](https://github.com/rootzoll/raspiblitz) or [Umbrel](https://getumbrel.com/) get you from zero to a running node in a day. For a deeper understanding of how channels, liquidity, and routing actually work, start with [Jameson Lopp's liquidity guide](https://blog.lopp.net/lightning-network-liquidity-management-guide/) and the [LND installation docs](https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md).
+If you've never set one up: [RaspiBlitz](https://github.com/raspiblitz/raspiblitz) or [Umbrel](https://getumbrel.com/) get you from zero to a running node in a day. For a deeper understanding of how channels, liquidity, and routing actually work, start with [Jameson Lopp's liquidity guide](https://blog.lopp.net/lightning-network-liquidity-management-guide/) and the [LND installation docs](https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md).
 
 If you're choosing between implementations: [LND](https://github.com/lightningnetwork/lnd) (Lightning Network Daemon, Go) and [Core Lightning (CLN)](https://github.com/ElementsProject/lightning) are the two main ones. CLN is plugin-driven and lighter; LND is more GUI-friendly and has more third-party tooling.
 
@@ -98,10 +98,14 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [LND Backup and Recovery Strategies](https://github.com/lightningnetwork/lnd/blob/master/docs/recovery.md)
 - [Core Lightning Backup Best Practices](https://lightning.readthedocs.io/BACKUP.html)
 - [Aezeed Mnemonic Checker](https://github.com/lightninglabs/aezeedcheck)
+- [Chantools: Channel Recovery and Fund-Rescue Tools for LND](https://github.com/lightninglabs/chantools)
+- [cln-backup: Core Lightning Plugin for Off-Site Static Channel Backups](https://github.com/BoltzExchange/cln-backup)
+- [Lifeboat: Seed-Only LND Channel Recovery Using Encrypted Nostr Backups](https://github.com/ANSHSINGH5999/lifeboat)
+- [VSS Server: Versioned Storage Service for LDK Node Backups](https://github.com/synonymdev/vss-server)
 
 ## Self-Hosting Solutions
 
-- [RaspiBlitz: DIY Bitcoin & Lightning Node](https://github.com/rootzoll/raspiblitz)
+- [RaspiBlitz: DIY Bitcoin & Lightning Node](https://github.com/raspiblitz/raspiblitz)
 - [Umbrel: User-Friendly Bitcoin Node](https://getumbrel.com/)
 - [MyNode: Full Bitcoin Node & Lightning Network Box](https://mynodebtc.com/)
 - [NixBitcoin: Nix-based Bitcoin Node](https://nixbitcoin.org/)
@@ -110,6 +114,10 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Awning: Portable Docker-Only Bitcoin + Lightning Node](https://github.com/giovantenne/awning)
 - [TunnelSats: Pre-Configured VPN for Lightning Nodes](https://github.com/Tunnelsats/tunnelsats)
 - [bitcoinix: NixOS Lightning Node Modules](https://github.com/bitcoinix/bitcoinix)
+- [Polar: One-Click Local Lightning Networks for Testing](https://github.com/jamaljsr/polar)
+- [Allod: Self-Custodial Lightning Node Stack Built on LDK Server](https://github.com/frnandu/allod)
+- [ldk-node-bundle: Docker, Umbrel, and StartOS Packages for Self-Hosting LDK Server](https://github.com/vincenzopalazzo/ldk-node-bundle)
+- [phoenixd on StartOS](https://github.com/Start9Labs/phoenixd-startos)
 
 ## Managed Cloud Hosting
 
@@ -124,6 +132,10 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Eclair: Scala-based Lightning Implementation](https://github.com/ACINQ/eclair)
 - [LDK-node](https://github.com/lightningdevkit/ldk-node)
 - [LDK Server: Fully-Functional Lightning Node Daemon](https://github.com/lightningdevkit/ldk-server)
+- [phoenixd: Server-Side Lightning Node for Receiving and Sending Payments](https://github.com/ACINQ/phoenixd)
+- [Spark: Statechain-Based Bitcoin Layer for Instant Transfers and Lightning Interop](https://github.com/buildonspark/spark)
+- [Breez SDK (Spark): Non-Custodial SDK for Bitcoin, Lightning, and Spark](https://github.com/breez/spark-sdk)
+- [LNI: Unified Remote Interface for CLN, LND, Phoenixd, and Spark](https://github.com/lightning-node-interface/lni)
 
 ## Node Management Web Interfaces
 
@@ -137,6 +149,10 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Bitcoin Connect: Enable WebLN in All Browsers with a Single Button](https://github.com/getAlby/bitcoin-connect)
 - [Lightning Driver UI: Node Manager for CLN and LND](https://github.com/jfrader/lightning-driver-ui)
 - [LDK Server GUI: Web Dashboard for LDK Server](https://github.com/randomlogin/ldk-server-gui)
+- [ZEUS: Mobile Wallet and Remote Node Manager for LND and Core Lightning](https://github.com/ZeusLN/zeus)
+- [Phoenixd Dashboard: Self-Hosted Web Dashboard for phoenixd](https://github.com/MiguelMedeiros/phoenixd-dashboard)
+- [LDK Pocket: Android Companion for LDK Server with BOLT11 and BOLT12](https://github.com/thesimplekid/ldk-pocket)
+- [Zeus Control: Self-Hosted Web Dashboard for Core Lightning and LND](https://github.com/EarthSkyman/zeus-control)
 
 ## Security Tools
 
@@ -144,16 +160,15 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Sphinx Key: Hardware Security Module for Lightning](https://github.com/stakwork/sphinx-key)
 - [Lightning Vault: Secure Key Management Solution](https://github.com/bolt-observer/lightning-vault/)
 - [Validating Lightning Signer (VLS): Library for Securing Lightning Nodes](https://gitlab.com/lightning-signer/validating-lightning-signer)
-- [ngx_l402: Nginx Module for L402 Lightning Network Authentication](https://github.com/DhananjayPurohit/ngx_l402)
+- [ngx_l402: Nginx Module for L402 Lightning Network Authentication](https://github.com/ngx-l402/ngx-l402)
 
 ## Node Management Tools
 
 ### CLN Tools 
 - [CLN Cheatsheet: Quick Reference for Core Lightning Commands](https://github.com/grubles/cln-cheatsheet)
 - [lnurl-commando](https://github.com/jb55/lnurl-commando) - An lnurl/lnaddress server that fetches invoices over commando
-- [CLBOSS: Automated Core Lightning Node Manager](https://github.com/ZmnSCPxj/clboss)
+- [CLBOSS: Automated Core Lightning Node Manager](https://github.com/ksedgwic/clboss)
 - [Rune Workshop](https://jb55.com/runes) - A web UI for constructing commando auth runes
-- [c-lightning-REST](https://github.com/Ride-The-Lightning/c-lightning-REST) - REST APIs for c-lightning written with node.js
 - [circular](https://github.com/giovannizotta/circular) - Core Lightning plugin that helps routing nodes rebalance their channels 
 - [consolidator](https://github.com/daywalker90/consolidator/) - Core lightning (CLN) plugin to help consolidate your UTXO's
 - [sling](https://github.com/daywalker90/sling) - Core Lightning plugin to automatically rebalance multiple channels
@@ -172,29 +187,40 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [CLN exporter](https://github.com/niftynei/exporter) - Core Lightning plugin that exposes Prometheus metrics and compact channel history.
 - [barq](https://github.com/coffee-tools/barq) - Core Lightning plugin that pays BOLT11 and BOLT12 invoices with LDK pathfinding.
 - [cln-mint](https://github.com/lnurlcash/cln-mint) - Core Lightning plugin that runs an LNURLcash mint funded by the node.
+- [hold](https://github.com/BoltzExchange/hold) - Core Lightning plugin for creating and settling hold invoices.
+- [payto](https://github.com/urza/payto) - Core Lightning companion app that pays Lightning addresses, LNURL, BIP353 DNS payment instructions, and BOLT12 offers.
+- [BumpIt](https://github.com/ca-ruz/bumpit) - Core Lightning plugin that creates CPFP transactions to speed up stuck channel-opening transactions.
+- [Zappit](https://github.com/niftynei/zappit) - Core Lightning probe and policy plugin with a Chrome dashboard and a terminal liquidity cockpit.
+- [LNRadar](https://github.com/Lagrang3/lnradar) - Core Lightning plugin written in Rust that probes the network to learn about channel liquidity.
+- [cln-hub](https://github.com/jjacke13/cln-hub) - LndHub-compatible HTTP API server implemented as a Core Lightning plugin.
+- [canopus](https://github.com/takinbrrrr/canopus) - Core Lightning plugin that hosts bLIP-17 hosted channels, written in Rust.
+- [superscalar-cln](https://github.com/8144225309/superscalar-cln) - SuperScalar channel factory plugin for Core Lightning implementing bLIP-56.
+- [cln-peer-inspect](https://github.com/PersianLightning/cln-peer-inspect) - Local-only Core Lightning tool that fingerprints peers, decodes BOLT 9 feature bits, and scans client diversity.
 
 ### LND Tools
 - [Balance of Satoshis: Advanced Node Management Toolkit](https://github.com/alexbosworth/balanceofsatoshis)
 - [BOS Commands Document: Comprehensive Guide to Balance of Satoshis](https://github.com/niteshbalusu11/BOS-Commands-Document)
 - [Charge-LND: Automated Fee Management for LND](https://github.com/accumulator/charge-lnd)
-- [Rebalance-LND: Channel Rebalancing Tool](https://github.com/C-Otto/rebalance-lnd)
 - [CircuitBreaker: Automated Channel Management](https://github.com/lightningequipment/circuitbreaker)
 - [LNDPyTools: Python-based LND Management Utilities](https://github.com/Gridflare/lndpytools)
-- [Lightning Jet: Advanced Node Optimization Tool](https://github.com/itsneski/lightning-jet)
+- [Lightning Jet: Advanced Node Optimization Tool](https://github.com/drneski/lightning-jet)
 - [LNDManage: Python-based LND Management Suite](https://github.com/bitromortac/lndmanage)
-- [LNTop: Top-like Monitoring Tool for LND](https://github.com/edouardparis/lntop)
 - [Suez: Channel Rebalancing Script](https://github.com/prusnak/suez)
-- [Lnaudit](https://github.com/NonsoAmadi10/lnaudit) - A security auditing framework for Lightning Network infrastructure. Comprehensive configuration scanning and runtime checks for LND nodes.
-- [LND-ManageJ: Java-based LND Management Tool](https://github.com/C-Otto/lnd-manageJ)
+- [Lnaudit](https://github.com/0xciph3r/lnaudit) - A security auditing framework for Lightning Network infrastructure. Comprehensive configuration scanning and runtime checks for LND nodes.
 - [LNDmon: Drop-in LND Monitoring with Prometheus+Grafana](https://github.com/lightninglabs/lndmon)
 - [LNC Web: Lightning Node Connect for Web Applications](https://github.com/lightninglabs/lnc-web)
 - [Lightning Node Connect: Remote Node Access for LND Applications](https://github.com/lightninglabs/lightning-node-connect)
 - [LNDinit: Cloud Infrastructure Tooling for LND Provisioning](https://github.com/lightninglabs/lndinit)
 - [LndHub.go: Accounting Wrapper for Lightning Network (LndHub Compatible)](https://github.com/getAlby/lndhub.go)
-- [NodeGuard: Self-Hosted Treasury and Channel Management for LND](https://github.com/Elenpay/NodeGuard)
+- [NodeGuard: Self-Hosted Treasury and Channel Management for LND](https://github.com/Lunar-Rails/NodeGuard)
 - [Regolancer: Flexible CLI Rebalancer for LND](https://github.com/rkfg/regolancer)
 - [Liquidator: LND Channel Liquidity Daemon](https://github.com/Lunar-Rails/ep-liquidator)
 - [RaspiBolt Helper: Status banner and updater for a hand-installed RaspiBolt LND node](https://github.com/satcat21/raspibolt-helper)
+- [LNDK: BOLT12 Offers Daemon for LND](https://github.com/lndk-org/lndk)
+- [BOLT12 Pay](https://github.com/Alex71btc/lndk-pay) - Self-hosted Lightning address, payment, and identity server with native BOLT12 support for LND on Umbrel and StartOS.
+- [AcceptLND](https://github.com/aftermath2/acceptlnd) - Policy-based manager for incoming channel-open requests on LND.
+- [Lightning Python Tools](https://github.com/TrezorHannes/Lightning-Python-Tools) - Python scripts that automate Lightning node operation tasks.
+- [ln-health](https://github.com/shadowbipnode/ln-health) - Scores Lightning node health from 0 to 100, supporting LND and Core Lightning.
 
 
 ## Node Services
@@ -205,6 +231,8 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Alby Hub: Your Own Bitcoin Lightning Node](https://github.com/getAlby/hub)
 - [Lightning.Pub: Nostr Native Lightning Node](https://github.com/shocknet/Lightning.Pub)
 - [unbeholden-lnurl: Lightning Address Server for Your Own Node](https://github.com/unbeholdendev/unbeholden-lnurl)
+- [Flint: Nodeless Lightning for BTCPay Server Using Breez SDK Spark](https://github.com/sethforprivacy/flint)
+- [Bolt12 Server: BOLT12 Offers Server for Umbrel (LND + LNDK)](https://github.com/Silexperience210/bolt12-server)
 
 ## Channel Management
 
@@ -215,6 +243,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Lightning Network Autopilot: Automated Channel Management](https://github.com/renepickhardt/lightning-network-autopilot)
 - [Faraday: Lightning Channel Management & Optimization Tool](https://github.com/lightninglabs/faraday)
 - [PeerSwap Web: Lightweight Web UI for PeerSwap](https://github.com/Impa10r/peerswap-web)
+- [ldk-boss: Autopilot Daemon for LDK Server Channel, Fee, and Rebalance Management](https://github.com/toneloc/ldk-boss)
 
 ## Tutorials and Guides
 
@@ -236,7 +265,6 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 
 - [Coinos: Instant Bitcoin-to-Lightning Swaps](https://coinos.io/login)
 - [FixedFloat: Cryptocurrency Exchange with Lightning Support](https://fixedfloat.com/)
-- [SideShift: Automated Crypto Trading Platform](https://sideshift.ai/btc/ln)
 - [Boltz Exchange: Non-Custodial Bitcoin Exchange](https://boltz.exchange/) - swaps LN, BTC, L-BTC
 - [Lightning Loop: Submarine Swaps for Liquidity Management](https://github.com/lightninglabs/loop)
 - [Boltz Client: Non-Custodial Swap Client for CLN & LND](https://github.com/BoltzExchange/boltz-client)
@@ -259,14 +287,17 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Bitrefill Thor Channels: On-Demand Lightning Channels](https://www.bitrefill.com/buy/lightning-channel/)
 - [Voltage Flow: Automated Liquidity Management](https://voltage.cloud/flow/)
 - [Blocktank: Professional Lightning Service Provider](https://blocktank.to/)
+- [LIJOX LND Adapter: Turns an LND Node into an LSP for Lightning Wallets](https://github.com/dav1dpgit/lijox-lnd-adapter)
+- [Megalith LSPS1 Client Example: Buying an Inbound Channel with LDK Node](https://github.com/MegalithicBTC/lsps1-client-example)
+- [Megalith LSPS2 Client Example: Just-In-Time Channels with LDK Node](https://github.com/MegalithicBTC/lsps2-client-example)
+- [Alby LSP Price Board: LSP Channel Price Comparison](https://github.com/NodeDiver/alby-lsp-priceboard)
 
 ## Network Explorers
 
 - [1ML: Comprehensive Lightning Network Explorer](https://1ml.com/)
 - [Amboss Space: Advanced Lightning Network Analytics](https://amboss.space/)
-
-- [LN Lighthouse: Visual Lightning Network Explorer](https://lnlighthouse.online/)
 - [Mempool Lightning Explorer: Bitcoin and Lightning Integration](https://mempool.space/lightning)
+- [Sparkscan: Spark Network Explorer for Balances, Tokens, and Transactions](https://sparkscan.io/)
 
 ## Communities
 
@@ -302,6 +333,8 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Interactive Lightning Network Workshop](https://github.com/roeierez/lightning-workshop)
 - [Cyberhub's Lightning Network Resources](https://cyberhubnode.notion.site/cyberhubnode/Cyberhub-Home-34858179510a44)
 - [BitVPS guides](https://github.com/BitVPSLLC/vps-guides)
+- [BOLT 12: Offers Explained](https://bolt12.org/)
+- [Twelve Cash: BIP-353 DNS Payment Instructions for BOLT12 Offers](https://github.com/ATLBitLab/twelvecash)
 
 ## Network Statistics
 
