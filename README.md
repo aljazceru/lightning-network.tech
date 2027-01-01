@@ -115,7 +115,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [TunnelSats: Pre-Configured VPN for Lightning Nodes](https://github.com/Tunnelsats/tunnelsats)
 - [bitcoinix: NixOS Lightning Node Modules](https://github.com/bitcoinix/bitcoinix)
 - [Polar: One-Click Local Lightning Networks for Testing](https://github.com/jamaljsr/polar)
-- [Allod: Self-Custodial Lightning Node Stack Built on LDK Server](https://github.com/frnandu/allod)
+- [Allod: Self-Custodial Lightning Node Stack Built on LDK Server](https://github.com/allodme/allod)
 - [ldk-node-bundle: Docker, Umbrel, and StartOS Packages for Self-Hosting LDK Server](https://github.com/vincenzopalazzo/ldk-node-bundle)
 - [phoenixd on StartOS](https://github.com/Start9Labs/phoenixd-startos)
 
@@ -149,6 +149,9 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Bitcoin Connect: Enable WebLN in All Browsers with a Single Button](https://github.com/getAlby/bitcoin-connect)
 - [Lightning Driver UI: Node Manager for CLN and LND](https://github.com/jfrader/lightning-driver-ui)
 - [LDK Server GUI: Web Dashboard for LDK Server](https://github.com/randomlogin/ldk-server-gui)
+- [Lightning Mate: Umbrel Autopilot for LND Fees and Rebalances](https://github.com/opensourceminers/lightningmate)
+- [Lightning Control Center: Self-Hosted Dashboard for LND](https://github.com/lioranecho-cpu/lightning-control-center)
+- [LightningOS Light: Mainnet Manager for LND](https://github.com/jvxis/brln-os-light)
 - [ZEUS: Mobile Wallet and Remote Node Manager for LND and Core Lightning](https://github.com/ZeusLN/zeus)
 - [Phoenixd Dashboard: Self-Hosted Web Dashboard for phoenixd](https://github.com/MiguelMedeiros/phoenixd-dashboard)
 - [LDK Pocket: Android Companion for LDK Server with BOLT11 and BOLT12](https://github.com/thesimplekid/ldk-pocket)
@@ -270,6 +273,7 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [Boltz Client: Non-Custodial Swap Client for CLN & LND](https://github.com/BoltzExchange/boltz-client)
 - [PeerSwap: Channel-Aware Bitcoin and Liquid Swaps for Lightning Nodes](https://github.com/ElementsProject/peerswap)
 - [ZigZag: Fast Crypto Exchange with Lightning Support](https://zigzag.io/)
+- [AceChange: Crypto Swaps with Lightning Support](https://www.acechange.io/) - swaps LN BTC to and from on-chain BTC, stablecoins and other coins; no account, optional "More anonymous" mode
 
 ### Liquidity Marketplaces
 
@@ -283,7 +287,6 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [LNBIG: Large-Scale Lightning Network Service Provider](https://lnbig.com/)
 - [Lightning Network Plus (LN+): Collaborative Channel Opening](https://lightningnetwork.plus/)
 
-- [LightningTo.Me: Free Inbound Liquidity Service](https://lightningto.me/)
 - [Bitrefill Thor Channels: On-Demand Lightning Channels](https://www.bitrefill.com/buy/lightning-channel/)
 - [Voltage Flow: Automated Liquidity Management](https://voltage.cloud/flow/)
 - [Blocktank: Professional Lightning Service Provider](https://blocktank.to/)
@@ -297,7 +300,9 @@ This site is a curated index of node-operator resources — not a tutorial itsel
 - [1ML: Comprehensive Lightning Network Explorer](https://1ml.com/)
 - [Amboss Space: Advanced Lightning Network Analytics](https://amboss.space/)
 - [Mempool Lightning Explorer: Bitcoin and Lightning Integration](https://mempool.space/lightning)
+- [Gossip Observer: Lightning Gossip Propagation Metrics](https://gossip-observer.jharveyb.xyz/)
 - [Sparkscan: Spark Network Explorer for Balances, Tokens, and Transactions](https://sparkscan.io/)
+- [LN Lighthouse: Visual Lightning Network Explorer](https://lnlighthouse.online/)
 
 ## Communities
 
